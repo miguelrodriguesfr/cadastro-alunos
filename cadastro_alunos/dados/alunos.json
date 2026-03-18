@@ -1,0 +1,18 @@
+[
+    {
+        "id": "56354afad9434138",
+        "nome": "Miguel",
+        "nota1": 9,
+        "nota2": 10,
+        "media": 9.5,
+        "situacao": "Aprovado"
+    },
+    {
+        "id": "ebd7d85de42c5112",
+        "nome": "jose",
+        "nota1": 7,
+        "nota2": 9,
+        "media": 8,
+        "situacao": "Aprovado"
+    }
+]
